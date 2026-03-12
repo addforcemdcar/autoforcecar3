@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Autoforce Cars | Castrol Car Workshop Surat</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', Arial, sans-serif;
+    }
+
+    body {
+      background: #0f0f0f;
+      color: white;
+    }
+
+    header {
+      background: #000;
+      padding: 20px;
+      text-align: center;
+      border-bottom: 2px solid #ffcc00;
+    }
+
+    header h1 {
+      color: #ffcc00;
+      letter-spacing: 1px;
+    }
+
+    header p {
+      color: #ccc;
+      font-size: 0.95rem;
+      margin-top: 5px;
+    }
+
+    nav {
+      background: #1b1b1b;
+      text-align: center;
+      padding: 12px;
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      border-bottom: 1px solid #333;
+    }
+
+    nav a {
+      color: white;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: 600;
+      transition: 0.2s;
+      display: inline-block;
+    }
+
+    nav a:hover {
+      color: #ffcc00;
+      transform: translateY(-2px);
+    }
+
+    .hero {
+      padding: 70px 20px;
+      text-align: center;
+      background: linear-gradient(145deg, #0a0a0a, #1a1a1a);
+      border-bottom: 1px solid #2a2a2a;
+    }
+
+    .hero h2 {
+      font-size: 2.8rem;
+      color: #ffcc00;
+      font-weight: 700;
+    }
+
+    .hero p {
+      margin: 15px 0 10px;
+      font-size: 1.3rem;
+      color: #ddd;
+    }
+
+    .btn {
+      display: inline-block;
+      background: #ffcc00;
+      color: black;
+      padding: 14px 38px;
+      margin-top: 20px;
+      text-decoration: none;
+      border-radius: 50px;
+      font-weight: 700;
+      font-size: 1.2rem;
+      letter-spacing: 0.5px;
+      transition: 0.3s;
+      border: 2px solid #ffcc00;
+    }
+
+    .btn:hover {
+      background: transparent;
+      color: #ffcc00;
+      border: 2px solid #ffcc00;
+    }
+
+    .section {
+      padding: 70px 20px;
+      text-align: center;
+      max-width: 1280px;
+      margin: 0 auto;
+    }
+
+    .section h2 {
+      font-size: 2.4rem;
+      color: #ffcc00;
+      margin-bottom: 20px;
+      border-bottom: 2px solid #2a2a2a;
+      display: inline-block;
+      padding-bottom: 8px;
+    }
+
+    .about-text {
+      max-width: 800px;
+      margin: 30px auto 0;
+      font-size: 1.15rem;
+      line-height: 1.6;
+      color: #ccc;
+    }
+
+    .services {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 24px;
+      margin-top: 50px;
+    }
+
+    .card {
+      background: #1b1b1b;
+      padding: 28px 12px;
+      border-radius: 20px;
+      transition: 0.25s ease;
+      font-weight: 600;
+      font-size: 1.1rem;
+      border: 1px solid #333;
+      box-shadow: 0 8px 0 #0a0a0a;
+    }
+
+    .card:hover {
+      transform: translateY(-8px);
+      background: #222;
+      border-color: #ffcc00;
+      box-shadow: 0 12px 0 #0a0a0a;
+    }
+
+    .package {
+      background: #ffcc00;
+      color: black;
+      padding: 40px 20px;
+      border-radius: 40px;
+      margin: 40px auto 0;
+      max-width: 800px;
+      border: 4px solid #fff5d6;
+      box-shadow: 0 20px 30px rgba(255, 204, 0, 0.15);
+    }
+
+    .package h1 {
+      font-size: 3.5rem;
+      margin-bottom: 20px;
+      font-weight: 800;
+      letter-spacing: 2px;
+    }
+
+    .package p {
+      font-size: 1.2rem;
+      margin: 10px 0;
+      font-weight: 500;
+      background: rgba(0,0,0,0.04);
+      padding: 6px 0;
+      border-radius: 40px;
+    }
+
+    .contact-grid {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 40px;
+      margin: 40px 0 20px;
+    }
+
+    .contact-card {
+      background: #1f1f1f;
+      padding: 30px 35px;
+      border-radius: 30px;
+      min-width: 260px;
+      border: 1px solid #333;
+    }
+
+    .contact-card p {
+      margin: 12px 0;
+      font-size: 1.15rem;
+    }
+
+    .contact-card i { 
+      color: #ffcc00; 
+      margin-right: 8px;
+    }
+
+    .hours {
+      background: #1b1b1b;
+      padding: 20px 30px;
+      border-radius: 40px;
+      display: inline-block;
+      margin-top: 20px;
+    }
+
+    .hours span {
+      color: #ffcc00;
+      font-weight: bold;
+    }
+
+    .map iframe {
+      width: 100%;
+      max-width: 1000px;
+      height: 380px;
+      border: 0;
+      margin-top: 30px;
+      border-radius: 30px;
+      box-shadow: 0 0 20px #000;
+    }
+
+    .footer {
+      background: #000;
+      padding: 30px 20px;
+      text-align: center;
+      color: #aaa;
+      font-size: 0.95rem;
+      border-top: 2px solid #ffcc00;
+    }
+
+    .whatsapp {
+      position: fixed;
+      bottom: 25px;
+      right: 25px;
+      background: #25D366;
+      color: white;
+      padding: 16px 20px;
+      border-radius: 60px;
+      font-size: 28px;
+      text-decoration: none;
+      line-height: 1;
+      box-shadow: 0 6px 14px rgba(0,0,0,0.5);
+      transition: 0.2s;
+      z-index: 99;
+    }
+
+    .whatsapp:hover {
+      background: #20b859;
+      transform: scale(1.1);
+    }
+
+    /* business details block (about/contact extras) */
+    .business-meta {
+      background: #111;
+      border-radius: 40px;
+      padding: 40px;
+      margin-top: 50px;
+      border: 1px solid #2a2a2a;
+      text-align: left;
+    }
+
+    .meta-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 30px;
+      margin-top: 20px;
+    }
+
+    .meta-item {
+      margin-bottom: 15px;
+    }
+
+    .meta-item strong {
+      color: #ffcc00;
+      display: block;
+      font-size: 1.2rem;
+      margin-bottom: 8px;
+    }
+
+    .meta-item ul {
+      list-style: none;
+      color: #bbb;
+    }
+
+    .meta-item li {
+      margin: 6px 0;
+    }
+
+    @media (max-width: 600px) {
+      .hero h2 { font-size: 2rem; }
+      nav a { margin: 0 8px; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>AUTOFORCE CARS</h1>
+  <p>Castrol Car Workshop | We Care For Your Car</p>
+</header>
+
+<nav>
+  <a href="#">Home</a>
+  <a href="#about">About</a>
+  <a href="#services">Services</a>
+  <a href="#contact">Contact</a>
+  <a href="#business-info">More</a>
+</nav>
+
+<section class="hero">
+  <h2>Premium Car Service ₹2999</h2>
+  <p>Free Pick-up & Drop Available • Genuine Castrol Oil</p>
+  <a class="btn" href="tel:9099566093">📞 Call Now 90995 66093</a>
+</section>
+
+<!-- about + business core -->
+<section id="about" class="section">
+  <h2>About Autoforce Cars</h2>
+  <div class="about-text">
+    <p><strong>Autoforce Cars (Castrol Car Workshop)</strong> is a trusted auto repair and car service center located in Saroli, Surat. Since <strong>10 December 2018</strong> we have been providing professional servicing, car painting, electrical repair and used car dealing services with expert technicians and genuine parts. <em>We Care for your Car</em> – that's our promise.</p>
+  </div>
+</section>
+
+<!-- services grid (expanded) -->
+<section id="services" class="section">
+  <h2>Our Services</h2>
+  <div class="services">
+    <div class="card">🔧 Engine Oil Service</div>
+    <div class="card">🛢️ Oil Filter Change</div>
+    <div class="card">🌬️ Air Filter Replacement</div>
+    <div class="card">❄️ Coolant Check</div>
+    <div class="card">🛑 Brake Service</div>
+    <div class="card">⚙️ Gear Oil Service</div>
+    <div class="card">🌀 AC Checkup</div>
+    <div class="card">📐 Wheel Alignment</div>
+    <div class="card">🧼 Car Sanitization</div>
+    <div class="card">⚡ Electrical Repair</div>
+    <div class="card">🎨 Car Painting</div>
+    <div class="card">🤝 Used Car Dealer</div>
+    <!-- additional categories from "more" -->
+    <div class="card">🛡️ Insurance agency</div>
+    <div class="card">🔩 Car Body Parts</div>
+  </div>
+</section>
+
+<!-- special package -->
+<section class="section">
+  <h2>Special Service Package</h2>
+  <div class="package">
+    <h1>₹2999 Only</h1>
+    <p>✔ Engine Oil Free (Castrol)</p>
+    <p>✔ Oil Filter Free</p>
+    <p>✔ Air Filter Free</p>
+    <p>✔ Brake Oil Free</p>
+    <p>✔ AC Checkup Free</p>
+    <p>✔ Wheel Alignment Free</p>
+    <p>✔ Car Sanitization Free</p>
+  </div>
+</section>
+
+<!-- contact & location + more details (merged) -->
+<section id="contact" class="section contact" style="background:#0c0c0c; border-radius: 0;">
+  <h2>Contact Us</h2>
+  <div class="contact-grid">
+    <div class="contact-card">
+      <p><span style="color:#ffcc00;">📞</span> <strong>90995 66093</strong></p>
+      <p><span style="color:#ffcc00;">📧</span> care@autoforce.in</p>
+      <p><span style="color:#ffcc00;">⏰</span> Mon-Sat: 9am – 8pm</p>
+    </div>
+    <div class="contact-card">
+      <p><span style="color:#ffcc00;">📍</span> Near Himachal Marble<br>Puna Kumbhariya Road<br>Saroli, Surat - 395010</p>
+    </div>
+  </div>
+
+  <!-- hours & service areas (more details) -->
+  <div class="hours">
+    <span>✓ Open since 2018</span> &nbsp; | &nbsp; 
+    <span>✓ Free pick-up/drop</span> &nbsp; | &nbsp; 
+    <span>✓ Castrol professional</span>
+  </div>
+</section>
+
+<!-- expanded business info: categories, service area etc (the "more" block) -->
+<section id="business-info" class="section" style="padding-top:20px;">
+  <div class="business-meta">
+    <h2 style="border:none; display:block; text-align:left;">More about Autoforce</h2>
+    <div class="meta-grid">
+      <div class="meta-item">
+        <strong>📋 Business categories</strong>
+        <ul>
+          <li>Auto repair shop (primary)</li>
+          <li>Car dealer</li>
+          <li>Car painting</li>
+          <li>Used car dealer</li>
+          <li>Insurance agency</li>
+          <li>Electrical repair shop</li>
+          <li>Car body parts supplier</li>
+        </ul>
+      </div>
+      <div class="meta-item">
+        <strong>📍 Service areas</strong>
+        <ul>
+          <li>Vyara, Gujarat</li>
+          <li>Kamrej, Gujarat</li>
+          <li>Bharuch, Gujarat</li>
+          <li>Navsari, Gujarat</li>
+          <li>Palsana, Gujarat</li>
+          <li>Kadodara, Gujarat</li>
+          <li>Ahmedabad, Gujarat</li>
+          <li>Bardoli 394601</li>
+        </ul>
+      </div>
+      <div class="meta-item">
+        <strong>ℹ️ Additional</strong>
+        <ul>
+          <li>Opening: 10 Dec 2018</li>
+          <li>Short name: AUTOFORCE_CARS</li>
+          <li>Castrol Car Workshop</li>
+          <li>We Care For Your Car</li>
+        </ul>
+      </div>
+    </div>
+    <p style="margin-top:30px; color:#aaa; text-align:center;">⭐ Authorized service point • genuine parts • insurance claim support</p>
+  </div>
+</section>
+
+<!-- google map embed -->
+<section class="section map">
+  <h2>Find Us On Map</h2>
+  <iframe src="https://maps.google.com/maps?q=Puna%20Kumbhariya%20Road%20Saroli%20Surat%20Gujarat%20395010&output=embed"></iframe>
+  <p style="margin-top:15px; color:#aaa;">Near Himachal Marble, Puna Kumbhariya Rd, Saroli, Surat</p>
+</section>
+
+<!-- footer -->
+<div class="footer">
+  © 2026 Autoforce Cars | Castrol Car Workshop — All rights reserved.<br>
+  <span style="color:#555;">Designed for autoforce • We Care For Your Car</span>
+</div>
+
+<!-- fixed whatsapp chat -->
+<a class="whatsapp" href="https://wa.me/919099566093" target="_blank" title="Chat on WhatsApp">💬</a>
+
+<!-- hidden span for extra phone consistency -->
+<span style="display:none;">contact 9099566093</span>
+</body>
+</html>
